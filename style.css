@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    background-color: antiquewhite;
+}
+
+
+#wrapper{
+    margin: 6rem  10rem;
+    padding: 1.5rem;
+}
+
+h1{
+    font-size: 1.8rem;
+    padding: 1.3rem;
+}
+
+h2{
+    font-size: 1.1rem;
+    padding:1rem;
+}
+
+#birthy{
+    padding: 0.4rem;
+    border-radius: 0.4rem;
+}
+
+button{
+    margin-top: 0.8rem;
+    margin-bottom: 0.8rem;
+    align-items: center;
+    padding: 0.6rem;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    border-radius: 0.4rem;
+}
