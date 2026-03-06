@@ -12,8 +12,9 @@ yourage.addEventListener('click', e=>{
 
 let newage = year - Number(product.value);
 
-feedback.innerText = "YOU ARE"+  " " + newage + " "  + " YEARS OOLD";
+feedback.innerText = "YOU ARE"+  " " + newage + " "  + " YEARS OLD";
 
 // console.log(newage);
 
 });
+
